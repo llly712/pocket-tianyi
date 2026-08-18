@@ -1,0 +1,43 @@
+# Build artifacts
+build/
+dist/
+*.o
+*.elf
+*.bin
+*.hex
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Large voicebank audio (regenerable via tools)
+release/voicebank_audio/
+voicebank_multi/
+firmware/pocket_tianyi/data/voicebank/
+firmware/pocket_tianyi/data/voicebank_multi/
+firmware/pocket_tianyi/data/*.wav
+firmware/pocket_tianyi/data/*.raw
+prototype/samples/
+
+# Audio output
+prototype/output*.wav
+prototype/*.wav
+release/output/
+release/src/output/
+tools/composer/*.wav
+
+# Embedded repo (EasyEDA skill)
+tools/easyeda-api-skill/
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Tokens / secrets
+*.token
+.github_token

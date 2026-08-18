@@ -1,0 +1,6 @@
+# 小星星.song v2 — filename-based
+t=120
+n=f_a_60.raw,500  f_a_60.raw,500  f_a_67.raw,500  f_a_67.raw,500
+n=f_a_69.raw,500  f_a_69.raw,500  f_a_67.raw,1000
+n=f_a_65.raw,500  f_a_65.raw,500  f_a_64.raw,500  f_a_64.raw,500
+n=f_a_62.raw,500  f_a_62.raw,500  f_a_60.raw,1000

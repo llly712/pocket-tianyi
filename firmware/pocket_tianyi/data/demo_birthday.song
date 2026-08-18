@@ -1,0 +1,6 @@
+# 生日歌.song
+t=120
+n=zhu,5,0.75  ni,5,0.75  sheng,6,1.0  ri,5,1.0  kuai,1,1.0  le,7,1.5
+n=zhu,5,0.75  ni,5,0.75  sheng,6,1.0  ri,5,1.0  kuai,2,1.0  le,1,1.5
+n=zhu,5,0.75  ni,5,0.75  sheng,5,1.0  ri,3,1.0  kuai,1,1.0  le,7,1.0  le,6,1.5
+n=zhu,4,0.75  ni,4,0.75  sheng,3,1.0  ri,1,1.0  kuai,2,1.0  le,1,2.0
