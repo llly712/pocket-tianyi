@@ -1,4 +1,4 @@
-# Pocket Tianyi (口袋洛天依)
+# Pocket Tianyi
 
 一个口袋大小的洛天依歌声合成器。受 Pocket Miku (NSX-39) 启发，用 ESP32-S3 实现了硬件实时歌唱合成、电容触摸钢琴键盘、LED 引导演奏、WiFi 曲库上传等功能。
 
